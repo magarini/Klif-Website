@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ΚΛΙΦ</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <a class="logo" href="index.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">ΚΛΙΦ</a>
+
+    <!-- ===== MENU ===== -->
+    <nav class="menu">
+      <a class="tile" href="#about">
+        <div class="tint"><img src="images/Z7eUGHlE-removebg-preview 2.png"
+            alt></div>
+        <span>τι είναι το κλιφ?</span>
+      </a>
+      <a class="tile" href="archive.html">
+        <div class="tint"><img src="images/Frame 21.png" alt></div>
+        <span>αρχείο</span>
+      </a>
+
+      <a class="tile" href="#calendar">
+        <div class="tint tint-cal"><span class="cal"><img src="images/Calendar.png" alt></span></div>
+        <span>ημερολόγιο</span>
+      </a>
+      <!-- <a class="tile" href="#now">
+        <div class="tint tint-paper"><img src="images/IMG_20231213_224707 2.png"
+            alt></div>
+        <span>είναι κανένα εκεί<br> τώρα?</span>
+      </a> -->
+      <a class="tile" href="#housekeeping">
+        <div class="tint tint-blue"><img
+            src="images/0Qain03I-removebg-preview 1.png" alt></div>
+        <span>housekeeping</span>
+      </a>
+      <a class="tile" href="#processes">
+        <div class="tint"><img
+            src="images/IMG_20240525_155330-removebg-preview 2.png" alt></div>
+        <span>διαδικασίες</span>
+      </a>
+      <a class="tile" href="#toolbox">
+        <div class="tint"><img src="images/5-Wi7Vsu-removebg-preview 1.png"
+            alt></div>
+        <span>εργαλειοθήκη</span>
+      </a>
+      <a class="tile" href="#place">
+        <div class="tint tint-plan"><img src="images/1781094273023 2.png"
+            alt></div>
+        <span>ο τόπος*</span>
+      </a>
+    </nav>
+
+    <!-- ===== PANELS (open when their #id is in the URL) ===== -->
+
+    <section class="panel" id="about">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>τι είναι το κλιφ?</h2>
+      <p>
+        Το ΚΛΙΦ είναι ένα εργαστήριο που φιλοξενεί 6 άτομα από τα οποία το
+        καθένα
+        ασχολείται με την τέχνη του, είτε για μα βρίσκει το χώρο να ξεφεύγει και
+        να
+        από συμπιέζεται από την καθημερινότητα, είτε για να δουλεύει κάποιο
+        ατομικό
+        project που τρέχει. Αντίστοιχα ανά περιόδους οργανώνει μικρά εβεντ για
+        την
+        ενίσχυση του αλλά και για βοηθάει άλλες ομάδες και φίλα που χρειάζονται
+        χώρο
+        να στεγάσουν τις ίδιες τους.
+      </p>
+      <div class="links">
+        <a href="https://maps.google.com/?q=Καλλιφρονά+67,+Κυψέλη"
+          target="_blank">Καλλιφρονά 67, Κυψέλη</a>
+        <a href="https://instagram.com/" target="_blank">insta</a>
+        <a href="mailto:hello@example.com">mail</a>
+      </div>
+    </section>
+
+    <section class="panel" id="now">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>είναι κανένα εκεί τώρα?</h2>
+      <p>Γράψε εδώ πότε είναι ανοιχτό το εργαστήριο ή ποιος είναι μέσα.</p>
+    </section>
+
+    <section class="panel" id="calendar">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>ημερολόγιο</h2>
+      <iframe src="https://calendar.google.com/calendar/embed?src=klifparty%40gmail.com&amp;ctz=Europe%2FAthens&amp;mode=WEEK&amp;hl=el&amp;wkst=2&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0" title="ημερολόγιο" loading="lazy"></iframe>
+    </section>
+
+    <section class="panel" id="housekeeping">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>housekeeping</h2>
+      <p>Κείμενο για τη φροντίδα του χώρου.</p>
+    </section>
+
+    <section class="panel" id="processes">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>διαδικασίες</h2>
+      <p>Κείμενο για τις διαδικασίες.</p>
+    </section>
+
+    <section class="panel" id="toolbox">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>εργαλειοθήκη</h2>
+      <iframe src="https://docs.google.com/spreadsheets/d/10eXb43KrXZNo8Fblyp7JUDU6jYE-9uzkn71BgV6aN-k/edit?usp=sharing&amp;rm=minimal" title="εργαλειοθήκη" loading="lazy"></iframe>
+    </section>
+
+    <section class="panel" id="place">
+      <a class="close" href="#" aria-label="κλείσιμο"></a>
+      <h2>ο τόπος*</h2>
+      <p>Κείμενο για το χώρο.</p>
+      <img class="figure tint tint-plan-img" src="images/1781094273023 2.png"
+        alt="κάτοψη του χώρου">
+    </section>
+
+  </body>
+</html>
