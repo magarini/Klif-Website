@@ -10,7 +10,7 @@
   --red: #c10720;         /* crimson text + lines */
   --red-light: #cc1a32;   /* card details: 4.6:1 on the pink, the lightest that stays accessible (min 4.5) */
   --line: rgb(193 7 32 / .22); /* soft outline used for every box, card and embed: raise .22 for stronger */
-  --radius: 16px;         /* rounded corners on cards, boxes and embeds */
+  --radius: 8px;         /* rounded corners on cards, boxes and embeds */
   --pad: 48px;            /* page edge spacing */
   /* the pink/red duotone look applied to images */
   --tint: sepia(.35) saturate(1.9) hue-rotate(-22deg) brightness(1.18) contrast(.85);
