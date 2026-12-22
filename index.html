@@ -8,10 +8,87 @@
 </head>
 <body class="splash-page">
 
-  <!-- the whole screen is a link to the menu -->
-  <a class="splash" href="menu.html" aria-label="ΚΛΙΦ — μπες">
-    <span class="splash-logo">ΚΛΙΦ</span>
-  </a>
+  <!-- drag the images to move them, click the ΚΛΙΦ title to enter the menu -->
+  <div class="splash">
+    <!-- collage: --x / --y / --w are the position and width in the 1440×1024 Figma frame -->
+    <div class="collage">
+      <img src="images/introPage/0Qain03I-removebg-preview 1.png" alt="" draggable="false" style="--x:0; --y:136; --w:343">
+      <img src="images/introPage/5-Wi7Vsu-removebg-preview 1.png" alt="" draggable="false" style="--x:0; --y:0; --w:749">
+      <img src="images/introPage/IMG_20230923_201635-removebg-preview 1.png" alt="" draggable="false" style="--x:102; --y:257; --w:735">
+      <img src="images/introPage/gGeoaD9X-removebg-preview 1.png" alt="" draggable="false" style="--x:0; --y:257; --w:545">
+      <img src="images/introPage/IMG_20240525_155330-removebg-preview 1.png" alt="" draggable="false" style="--x:363; --y:0; --w:1077">
+      <img src="images/introPage/IMG_20240619_191645-removebg-preview 1.png" alt="" draggable="false" style="--x:704; --y:246; --w:736">
+      <img src="images/introPage/IMG_20230108_165013-removebg-preview 1.png" alt="" draggable="false" style="--x:992; --y:0; --w:448">
+      <img src="images/introPage/XrKdRBwx-removebg-preview 1.png" alt="" draggable="false" style="--x:0; --y:675; --w:466">
+      <img src="images/introPage/Z7eUGHlE-removebg-preview 1.png" alt="" draggable="false" style="--x:89; --y:0; --w:685">
+    </div>
+    <a class="splash-logo" href="menu.html" aria-label="ΚΛΙΦ — μπες" draggable="false">ΚΛΙΦ</a>
+  </div>
+
+  <script>
+    // Drag the collage images. Only the visible part of an image can be grabbed, not its transparent area.
+    const splash = document.querySelector(".splash");
+    const collage = document.querySelector(".collage");
+    const pieces = [...collage.querySelectorAll("img")].reverse(); // top one first
+    const pixel = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+    pixel.canvas.width = pixel.canvas.height = 1;
+    let drag = null;
+    let moved = false;
+    let press = { x: 0, y: 0 };
+
+    function pieceAt(x, y) {
+      return pieces.find((img) => {
+        const box = img.getBoundingClientRect();
+        if (!img.naturalWidth || x < box.left || x >= box.right || y < box.top || y >= box.bottom) return false;
+        const scale = img.naturalWidth / box.width;
+        pixel.clearRect(0, 0, 1, 1);
+        pixel.drawImage(img, -Math.floor((x - box.left) * scale), -Math.floor((y - box.top) * scale));
+        try {
+          return pixel.getImageData(0, 0, 1, 1).data[3] > 20;
+        } catch {
+          return true; // page opened straight from the disk: pixels can't be read, use the whole box
+        }
+      });
+    }
+
+    splash.addEventListener("pointerdown", (e) => {
+      if (!e.isPrimary || e.button !== 0) return;
+      moved = false;
+      press = { x: e.clientX, y: e.clientY };
+      const img = pieceAt(e.clientX, e.clientY);
+      if (!img) return;
+      const style = getComputedStyle(img);
+      drag = { img, startX: e.clientX, startY: e.clientY, x: +style.getPropertyValue("--x"), y: +style.getPropertyValue("--y") };
+    });
+
+    window.addEventListener("pointermove", (e) => {
+      if (!e.isPrimary) return;
+      if (!drag) {
+        if (e.pointerType === "mouse") splash.style.cursor = pieceAt(e.clientX, e.clientY) ? "grab" : "";
+        return;
+      }
+      // stay inside the window, so an image can't get lost
+      const dx = Math.min(Math.max(e.clientX, 0), innerWidth) - drag.startX;
+      const dy = Math.min(Math.max(e.clientY, 0), innerHeight) - drag.startY;
+      if (!moved && Math.hypot(dx, dy) < 6) return; // a small wobble still counts as a click
+      moved = true;
+      splash.style.cursor = "grabbing";
+      const unit = 1440 / collage.offsetWidth;
+      drag.img.style.setProperty("--x", drag.x + dx * unit);
+      drag.img.style.setProperty("--y", drag.y + dy * unit);
+    });
+
+    for (const type of ["pointerup", "pointercancel"]) {
+      window.addEventListener(type, () => { drag = null; splash.style.cursor = ""; });
+    }
+
+    // images can also be dragged from behind the title: letting go there must not open the menu (keyboard clicks have detail 0)
+    splash.addEventListener("click", (e) => {
+      if (e.detail && (moved || Math.hypot(e.clientX - press.x, e.clientY - press.y) >= 6)) e.preventDefault();
+      moved = false;
+    });
+    splash.addEventListener("dragstart", (e) => e.preventDefault());
+  </script>
 
 </body>
 </html>

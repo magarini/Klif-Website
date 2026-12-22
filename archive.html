@@ -8,12 +8,27 @@
 </head>
 <body>
 
-  <div class="backdrop" aria-hidden="true"></div>
+  <!-- faded images around the page edges: positions are in style.css, under .backdrop -->
+  <div class="backdrop" aria-hidden="true">
+    <img src="images/introPage/0Qain03I-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/5-Wi7Vsu-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/IMG_20230923_201635-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/gGeoaD9X-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/IMG_20240525_155330-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/IMG_20240619_191645-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/IMG_20230108_165013-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/XrKdRBwx-removebg-preview 1.png" alt="" loading="lazy">
+    <img src="images/introPage/Z7eUGHlE-removebg-preview 1.png" alt="" loading="lazy">
+  </div>
 
-  <a class="logo" href="menu.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω"><span class="logo-archive">αρχείο</span><span class="logo-klif">ΚΛΙΦ</span></a>
+  <a class="logo" href="menu.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">αρχείο</a>
 
   <!-- ===== EVENT CARDS (--r = tilt) ===== -->
   <main class="cards">
+    <a class="card" href="#take-back-the-time" style="--r:-4deg">
+      <div class="tint"><img src="images/take back the time/timeWorkshopPost (1).jpg" alt=""></div>
+      <div class="info"><h3>Take back the time</h3><p>workshop</p><p>November 2026</p></div>
+    </a>
     <a class="card" href="#bazaraki" style="--r:5deg">
       <div class="tint"><img src="images/bazaar/Screenshot 2026-06-20 at 14-15-25 (5) Instagram 1.png" alt=""></div>
       <div class="info"><h3>Bazaraki</h3><p>bazaar</p><p>June 2026</p></div>
@@ -39,8 +54,8 @@
       <div class="info"><h3>Houseraiders</h3><p>video game presentation &amp; party</p><p>January 2025</p></div>
     </a>
     <a class="card" href="#all-earths-dust" style="--r:-6deg">
-      <div class="tint"><img src="images/all earth's dust/IMG_20240525_155333-web.jpg" alt=""></div>
-      <div class="info"><h3>All Earth’s Dust</h3><p>workshop on feminist worldbuilding</p><p>2024</p></div>
+      <div class="tint"><img src="images/all earth's dust/earths-dust (2).png" alt=""></div>
+      <div class="info"><h3>All Earth’s Dust</h3><p>workshop on feminist worldbuilding</p><p>May 2024</p></div>
     </a>
     <a class="card landscape" href="#this-is-fine" style="--r:6deg">
       <div class="tint"><img src="images/this-is-fine-1.jpg" alt=""></div>
@@ -53,6 +68,23 @@
   </main>
 
   <!-- ===== EVENT DETAIL PANELS ===== -->
+
+  <section class="panel event" id="take-back-the-time">
+    <a class="close" href="#" aria-label="κλείσιμο"></a>
+    <h2>Take back the time</h2>
+    <div class="meta"><span>workshop</span><span>28 November 2026</span></div>
+    <img src="images/take back the time/timeWorkshopPost (1).jpg" alt="αφίσα Take back the time" loading="lazy">
+    <p>Πώς μετράμε τον χρόνο και πώς τον βιώνουμε; Πώς θα ήταν ο χρόνος αλλιώς; Τι θα αλλάζαμε και πώς θα τον σχεδιάζαμε;</p>
+    <p>Μέσα από σύντομες ιστορικές αναφορές και δημιουργικές ασκήσεις, θα εξερευνήσουμε την προσωπική μας σχέση με τον χρόνο, ζωγραφίζοντας, γράφοντας και παίζοντας με διαφορετικά υλικά.</p>
+    <p>Με ό,τι συγκεντρώσουμε, θα φτιάξουμε το ημερολόγιο του μέλλοντος, ή απλώς του 2027.</p>
+    <img src="images/take back the time/uVZFnhOn.jpg" alt="το εργαστήριο από ψηλά" loading="lazy">
+    <img src="images/take back the time/5yOwxE0K.jpg" alt="ζωγραφίζοντας γύρω από το τραπέζι" loading="lazy">
+    <img src="images/take back the time/fXl-nR1H.jpg" alt="παρέες στα τραπέζια του εργαστηρίου" loading="lazy">
+    <img src="images/take back the time/FQ3RDzz3.jpg" alt="ο χώρος του ΚΛΙΦ στη διάρκεια του εργαστηρίου" loading="lazy">
+    <img src="images/take back the time/PE_m49MK.jpg" alt="χειροποίητο ημερολόγιο από το εργαστήριο" loading="lazy">
+    <img src="images/take back the time/timeWorkshopPost (2).jpg" alt="αφίσα με την περιγραφή του εργαστηρίου" loading="lazy">
+    <img src="images/take back the time/timeWorkshopPost (3).jpg" alt="αφίσα με πληροφορίες συμμετοχής" loading="lazy">
+  </section>
 
   <section class="panel event" id="bazaraki">
     <a class="close" href="#" aria-label="κλείσιμο"></a>
@@ -122,10 +154,20 @@
   <section class="panel event" id="all-earths-dust">
     <a class="close" href="#" aria-label="κλείσιμο"></a>
     <h2>All Earth’s Dust</h2>
-    <div class="meta"><span>workshop on feminist worldbuilding</span><span>2024</span></div>
+    <div class="meta"><span>workshop on feminist worldbuilding</span><span>25–26 May 2024</span></div>
+    <img src="images/all earth's dust/earths-dust (2).png" alt="αφίσα All Earth’s Dust" loading="lazy">
+    <p>Ένα διήμερο καλλιτεχνικό εργαστήριο φεμινιστικής κοσμοπλασίας.</p>
+    <p>Αναζητώντας το νόημα στον οραματισμό εναλλακτικών κόσμων και τρόπων ύπαρξης, καλούμαστε να συλλέξουμε πράγματα, εργαλεία, κείμενα, χρόνο, ζωή, αισθήματα, σώματα και οτιδήποτε κρίνουμε πολύτιμο, για να κατασκευάσουμε ένα δικό μας παράλληλο μέλλον.</p>
+    <p>Συζητάμε για τον ρόλο της φαντασίας στη φεμινιστική σκέψη, τις σχέσεις με εμάς και τα άλλα εκεί που όλα τελειώνουν και ξαναρχίζουν, και την αξία μίας φεμινιστικής εργαλειοθήκης. Μοιραζόμαστε αυτά που μας ενδυναμώνουν και διαμορφώνουμε πιθανότητες συνύπαρξης.</p>
+    <p>Πώς σχεδιάζουμε έναν νέο κόσμο; Τι κρατάμε από τον παλιό;<br>
+    Πώς μπορούν τα εφόδιά μας να συνδυαστούν για να χτίσουμε τον νέο κόσμο;<br>
+    Πώς τα κάνουμε ποιήματα-ξόρκια, μαγικά φίλτρα, μεταμφιέσεις και φορεσιές;</p>
+    <p>Το εργαστήριο θα πραγματοποιηθεί σε δύο μέρη. Την πρώτη μέρα, θα συζητήσουμε για ό,τι μας ενδυναμώνει και μας δίνει κουράγιο, τους κόσμους για τους οποίους παλεύουμε ή που θα θέλαμε να ζούμε, μελετώντας τα υλικά που φέρνει ως προσφορά ή αποσκευή το καθένα μας. Τη δεύτερη μέρα, θα δημιουργήσουμε μικρά έργα-κειμήλια-μηχανισμούς ενεργοποίησης του νέου κόσμου, αντλώντας έμπνευση από παραδοσιακές παγανιστικές πρακτικές, μαγείες και ποιητικές.</p>
     <img src="images/all earth's dust/IMG_20240525_155333-web.jpg" alt="το τραπέζι του εργαστηρίου από ψηλά" loading="lazy">
-    <p>Description of the event.</p>
     <img src="images/all earth's dust/IMG_20240612_142811-web.jpg" alt="συλλογική ζωγραφιά από το εργαστήριο" loading="lazy">
+    <img src="images/all earth's dust/earths-dust (3).png" alt="αφίσα survival toolkits" loading="lazy">
+    <img src="images/all earth's dust/earths-dust (1).png" alt="αφίσα feminist worldbuilding" loading="lazy">
+    <img src="images/all earth's dust/earths-dust (4).png" alt="αφίσα με τις ημερομηνίες του εργαστηρίου" loading="lazy">
   </section>
 
   <section class="panel event" id="this-is-fine">

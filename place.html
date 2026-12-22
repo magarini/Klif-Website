@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ο χώρος — ΚΛΙΦ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="place-page">
+
+  <!-- one floor shows at a time: the one in the URL (#patari, #ypogeio), otherwise the ground floor -->
+
+  <!-- ===== ισόγειο (ground floor) ===== -->
+  <section class="floor" id="isogeio">
+    <a class="logo" href="menu.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">ο χώρος</a>
+    <div class="plan">
+      <svg viewBox="47 96 1346 902" role="group" aria-label="κάτοψη: ισόγειο">
+        <path class="thin" d="M722 150 L907.3 392 L937 496 M1040 396 L1138 524 L1216 524 M792.4 242 L869.5 183 M815.4 272 L892.4 213 M906.7 202.1 L974.7 150 M838.4 302 L915.4 243 M929.7 232.1 L1013.7 167.8 M861.4 332 L938.4 273 M952.7 262.1 L1036.6 197.8 M884.3 362 L961.4 303 M975.6 292.1 L1059.6 227.8 M907.3 392 L984.3 333 M998.6 322.1 L1082.6 257.8"/>
+        <path class="dotted" d="M635 150H1088 M216 549H1216"/>
+        <path class="pillars" d="M577 176H645V214H577Z M216 424H253V492H216Z M937 496H988V549H937Z M587 905H633V940H587Z M926 905H972V940H926Z M216 905H262V940H216Z"/>
+        <path class="walls" d="M687 150 L645 176 H216 V940 H648 M783 940 H1216 V432 L1000.1 150"/>
+        <path class="walls" d="M716 964V892 M676 932L716 892L756 932"/>
+        <text class="label" transform="translate(1256 268) rotate(90)">Ισόγειο</text>
+        <a class="stairs" href="#patari" aria-label="ανέβα στο πατάρι"><circle cx="978" cy="224" r="66.5"/><text x="978" y="224">ανέβα</text></a>
+        <a class="stairs" href="#ypogeio" aria-label="κατέβα στο υπόγειο"><circle cx="1081" cy="349" r="66.5"/><text x="1081" y="349">κατέβα</text></a>
+      </svg>
+    </div>
+    <p class="floor-text">Στο ισόγειο βρίσκεται ο κοινόχρηστος χώρος, καθώς και οι χώροι εργασίας μας. Συνήθως εδώ φιλοξενούνται οι περισσότερες εκδηλώσεις μας.</p>
+  </section>
+
+  <!-- ===== υπόγειο (basement) ===== -->
+  <section class="floor" id="ypogeio">
+    <a class="logo" href="menu.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">ο χώρος</a>
+    <div class="plan">
+      <svg viewBox="47 96 1346 902" role="group" aria-label="κάτοψη: υπόγειο">
+        <path class="thin" d="M216 492H416 M503 492H527V940 M216 611H391V940 M216 767H391 M655 188H755 M655 224H755"/>
+        <path class="dotted" d="M645 176H1086"/>
+        <path class="pillars" d="M577 176H645V214H577Z M216 424H253V492H216Z M937 496H988V549H937Z M587 905H633V940H587Z M926 905H972V940H926Z"/>
+        <path class="walls" d="M645 176 H216 V940 H1216 V432 L1020 176"/>
+        <path class="walls" d="M705 243V280 M685 260L705 280L725 260"/>
+        <text class="label" transform="translate(1251 247) rotate(90)">Υπόγειο</text>
+        <a class="stairs" href="#isogeio" aria-label="ανέβα στο ισόγειο"><circle cx="856" cy="175" r="66.5"/><text x="856" y="175">ανέβα</text></a>
+      </svg>
+    </div>
+    <p class="floor-text">Το υπόγειό μας έχει φιλοξενήσει εκθέσεις, πάρτι, προβολές. Λόγω της υγρασίας, ο χώρος δεν είναι πάντα κατάλληλος, καθώς συνήθως επιδεινώνεται το καλοκαίρι, ενώ το χειμώνα είναι σε καλύτερη κατάσταση.</p>
+  </section>
+
+  <!-- ===== πατάρι (loft) ===== -->
+  <section class="floor" id="patari">
+    <a class="logo" href="menu.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">ο χώρος</a>
+    <div class="plan">
+      <svg viewBox="47 96 1346 902" role="group" aria-label="κάτοψη: πατάρι">
+        <path class="thin" d="M112 807H1236 M595 446V683 M773.1 267.2 L978.6 535.5 M847.3 364 L944.2 289.9 M873.5 398.2 L970.3 324 M899.6 432.3 L996.5 358.2 M925.7 466.5 L1022.6 392.3 M951.9 500.6 L1048.8 426.4 M978.6 535.5 L1075.5 461.4"/>
+        <path class="pillars" d="M517 404H595V446H517Z M112 686H150V762H112Z M919 744H976V807H919Z"/>
+        <path class="walls" d="M1236 807 L1236 676 L1349.6 589 L1270 485 L1158.8 570.2 L870 193 L595 404 H112 V807"/>
+        <path class="walls" d="M1014.9 482.6 L1063.6 546.1 M1031.9 541.9 L1063.6 546.1 L1067.8 514.4"/>
+        <text class="label" transform="translate(1337 254) rotate(90)">Πατάρι</text>
+        <a class="stairs" href="#isogeio" aria-label="κατέβα στο ισόγειο"><circle cx="1024" cy="453" r="66.5"/><text x="1024" y="453">κατέβα</text></a>
+      </svg>
+    </div>
+    <p class="floor-text">Στο πατάρι βρίσκονται οι υπόλοιποι χώροι εργασίας μας.</p>
+  </section>
+
+</body>
+</html>

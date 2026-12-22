@@ -1,31 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="el">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ΚΛΙΦ</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="menu-page">
+    <!-- faded images around the page edges: positions are in style.css, under .backdrop -->
+    <div class="backdrop" aria-hidden="true">
+      <img
+        src="images/introPage/0Qain03I-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/5-Wi7Vsu-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/IMG_20230923_201635-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/gGeoaD9X-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/IMG_20240525_155330-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/IMG_20240619_191645-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/IMG_20230108_165013-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/XrKdRBwx-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+      <img
+        src="images/introPage/Z7eUGHlE-removebg-preview 1.png"
+        alt=""
+        loading="lazy"
+      />
+    </div>
 
-    <div class="backdrop" aria-hidden="true"></div>
-
-    <a class="logo" href="index.html"><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω">ΚΛΙΦ</a>
+    <a class="logo" href="index.html"
+      ><img class="arrow" src="icons/arrow_insert.svg" alt="πίσω" />ΚΛΙΦ</a
+    >
 
     <!-- ===== MENU ===== -->
     <nav class="menu">
       <a class="tile" href="#about">
-        <div class="tint"><img src="images/Z7eUGHlE-removebg-preview 2.png"
-            alt></div>
+        <div class="tint">
+          <img src="images/Z7eUGHlE-removebg-preview 2.png" alt />
+        </div>
         <span>τι είναι το κλιφ?</span>
       </a>
       <a class="tile" href="archive.html">
-        <div class="tint"><img src="images/Frame 21.png" alt></div>
+        <div class="tint"><img src="images/Frame 21.png" alt /></div>
         <span>αρχείο</span>
       </a>
 
       <a class="tile" href="#calendar">
-        <div class="tint tint-cal"><span class="cal"><img src="images/Calendar.png" alt></span></div>
+        <div class="tint tint-cal">
+          <span class="cal"><img src="images/Calendar.png" alt /></span>
+        </div>
         <span>ημερολόγιο</span>
       </a>
       <!-- <a class="tile" href="#now">
@@ -33,25 +84,28 @@
             alt></div>
         <span>είναι κανένα εκεί<br> τώρα?</span>
       </a> -->
-      <a class="tile" href="#housekeeping">
+      <!-- <a class="tile" href="#housekeeping">
         <div class="tint tint-blue"><img
             src="images/0Qain03I-removebg-preview 1.png" alt></div>
         <span>housekeeping</span>
-      </a>
+      </a> -->
       <a class="tile" href="#processes">
-        <div class="tint"><img
-            src="images/IMG_20240525_155330-removebg-preview 2.png" alt></div>
+        <div class="tint">
+          <img src="images/IMG_20240525_155330-removebg-preview 2.png" alt />
+        </div>
         <span>διαδικασίες</span>
       </a>
       <a class="tile" href="#toolbox">
-        <div class="tint"><img src="images/5-Wi7Vsu-removebg-preview 1.png"
-            alt></div>
+        <div class="tint">
+          <img src="images/5-Wi7Vsu-removebg-preview 1.png" alt />
+        </div>
         <span>εργαλειοθήκη</span>
       </a>
-      <a class="tile" href="#place">
-        <div class="tint tint-plan"><img src="images/1781094273023 2.png"
-            alt></div>
-        <span>ο τόπος*</span>
+      <a class="tile" href="place.html">
+        <div class="tint tint-plan">
+          <img src="images/plan-isogeio.svg" alt />
+        </div>
+        <span>ο χώρος</span>
       </a>
     </nav>
 
@@ -62,20 +116,18 @@
       <h2>τι είναι το κλιφ?</h2>
       <p>
         Το ΚΛΙΦ είναι ένα εργαστήριο που φιλοξενεί 6 άτομα από τα οποία το
-        καθένα
-        ασχολείται με την τέχνη του, είτε για μα βρίσκει το χώρο να ξεφεύγει και
-        να
-        από συμπιέζεται από την καθημερινότητα, είτε για να δουλεύει κάποιο
-        ατομικό
-        project που τρέχει. Αντίστοιχα ανά περιόδους οργανώνει μικρά εβεντ για
-        την
-        ενίσχυση του αλλά και για βοηθάει άλλες ομάδες και φίλα που χρειάζονται
-        χώρο
-        να στεγάσουν τις ίδιες τους.
+        καθένα ασχολείται με την τέχνη του, είτε για μα βρίσκει το χώρο να
+        ξεφεύγει και να από συμπιέζεται από την καθημερινότητα, είτε για να
+        δουλεύει κάποιο ατομικό project που τρέχει. Αντίστοιχα ανά περιόδους
+        οργανώνει μικρά εβεντ για την ενίσχυση του αλλά και για βοηθάει άλλες
+        ομάδες και φίλα που χρειάζονται χώρο να στεγάσουν τις ίδιες τους.
       </p>
       <div class="links">
-        <a href="https://maps.google.com/?q=Καλλιφρονά+67,+Κυψέλη"
-          target="_blank">Καλλιφρονά 67, Κυψέλη</a>
+        <a
+          href="https://maps.google.com/?q=Καλλιφρονά+67,+Κυψέλη"
+          target="_blank"
+          >Καλλιφρονά 67, Κυψέλη</a
+        >
         <a href="https://instagram.com/" target="_blank">insta</a>
         <a href="mailto:hello@example.com">mail</a>
       </div>
@@ -90,7 +142,11 @@
     <section class="panel" id="calendar">
       <a class="close" href="#" aria-label="κλείσιμο"></a>
       <h2>ημερολόγιο</h2>
-      <iframe src="https://calendar.google.com/calendar/embed?src=klifparty%40gmail.com&amp;ctz=Europe%2FAthens&amp;mode=WEEK&amp;hl=el&amp;wkst=2&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0" title="ημερολόγιο" loading="lazy"></iframe>
+      <iframe
+        src="https://calendar.google.com/calendar/embed?src=klifparty%40gmail.com&amp;ctz=Europe%2FAthens&amp;mode=WEEK&amp;hl=el&amp;wkst=2&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0"
+        title="ημερολόγιο"
+        loading="lazy"
+      ></iframe>
     </section>
 
     <section class="panel" id="housekeeping">
@@ -102,22 +158,30 @@
     <section class="panel" id="processes">
       <a class="close" href="#" aria-label="κλείσιμο"></a>
       <h2>διαδικασίες</h2>
-      <p>Κείμενο για τις διαδικασίες.</p>
+      <p>
+        Συναντιόμαστε μία φορά την εβδομάδα για συνέλευση. Εκεί βλέπουμε
+        λειτουργικά θέματα, επόμενα βήματα και οργανώνουμε τα επόμενα ιβέντς
+        μας.
+      </p>
+      <p>
+        Συχνά, συνεργαζόμαστε με άτομα & ομάδες που χρειάζονται χώρο για τις
+        ιδέες τους. Συναντιόμαστε στον χώρο και οργανώνουμε τις λεπτομέρειες και
+        τον τρόπο συνεργασίας, ανάλογα με τις ανάγκες κάθε φορά.</p><p>Προσπαθούμε όλα
+        τα ιβεντς που διοργανώνουμε, να είναι όσο πιο προσβάσιμα γίνεται στο
+        κοινό.</p> <p> Αν έχεις μία ιδέα που θες να μοιραστείς, στείλε μας στο
+        <a href="https://instagram.com/" target="_blank">insta</a> ή στο
+        klifparty@gmail.com.
+      </p>
     </section>
 
     <section class="panel" id="toolbox">
       <a class="close" href="#" aria-label="κλείσιμο"></a>
       <h2>εργαλειοθήκη</h2>
-      <iframe src="https://docs.google.com/spreadsheets/d/10eXb43KrXZNo8Fblyp7JUDU6jYE-9uzkn71BgV6aN-k/edit?usp=sharing&amp;rm=minimal" title="εργαλειοθήκη" loading="lazy"></iframe>
+      <iframe
+        src="https://docs.google.com/spreadsheets/d/10eXb43KrXZNo8Fblyp7JUDU6jYE-9uzkn71BgV6aN-k/edit?usp=sharing&amp;rm=minimal"
+        title="εργαλειοθήκη"
+        loading="lazy"
+      ></iframe>
     </section>
-
-    <section class="panel" id="place">
-      <a class="close" href="#" aria-label="κλείσιμο"></a>
-      <h2>ο τόπος*</h2>
-      <p>Κείμενο για το χώρο.</p>
-      <img class="figure tint tint-plan-img" src="images/1781094273023 2.png"
-        alt="κάτοψη του χώρου">
-    </section>
-
   </body>
 </html>
